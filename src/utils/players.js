@@ -165,7 +165,7 @@ export const players = [
       ratings: { pase: 92, vision: 88, recuperacion: 95, distribucion: 90, resistencia: 93 },
     },
     socials: {
-      instagram: 'https://www.instagram.com/ivancolman14/',
+      instagram: 'https://www.instagram.com/ivan_colman10/',
     },
   },
   {

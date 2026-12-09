@@ -161,16 +161,16 @@ export default function JugadoresPage() {
             sx={{ '@media (hover: hover) and (pointer: fine)': { _hover: { borderColor: 'rgba(201,168,76,0.6)', transform: 'translateY(-4px)' } } }}
           >
             <Text fontFamily="display" fontSize={{ base: '32px', md: '40px' }} lineHeight={0.9} textTransform="uppercase">
-              ¿Querés ser <Box as="span" color="brand.gold">parte</Box>?
+              Querés ser <Box as="span" color="brand.gold">parte</Box>?
             </Text>
             <Text fontSize="14px" color="brand.whiteMuted" maxW="26em">
               {activeTab === 'player'
-                ? 'Si sos futbolista y buscás representación, hablemos.'
-                : 'Si sos director técnico y buscás un nuevo proyecto, hablemos.'}
+                ? 'Si sos Futbolista y buscás representación profesional'
+                : 'Si sos Director técnico y buscás un nuevo proyecto'}
             </Text>
             <Box as="span" mt={1} px={5} py="12px" borderRadius="4px" bg="linear-gradient(135deg, #C9A84C, #9A7A35)" color="brand.black"
               fontSize="12px" fontWeight={600} letterSpacing="0.12em" textTransform="uppercase">
-              Quiero que me representen
+              CONTACTANOS
             </Box>
           </Flex>
         </Grid>
