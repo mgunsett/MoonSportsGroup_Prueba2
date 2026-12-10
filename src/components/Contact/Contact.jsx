@@ -1,15 +1,16 @@
 import { Box, Flex, Grid, Heading, Text } from '@chakra-ui/react'
-import { FaInstagram, FaWhatsapp } from 'react-icons/fa'
-import { FiArrowUpRight, FiMail } from 'react-icons/fi'
+import { FaInstagram, FaWhatsapp, FaLinkedinIn } from 'react-icons/fa'
+import { FiArrowUpRight } from 'react-icons/fi'
+import { RiMegaphoneLine } from "react-icons/ri";
 import { useGsapReveal } from '../../hooks/useGsapReveal'
 import logoMoon from '../../assets/images/logo_principal.webp'
 
 
 export const CONTACT_CHANNELS = [
-  { label: 'WhatsApp', handle: '+54 9 11 0000 0000', note: 'La vía más rápida', href: 'https://wa.me/5491100000000', icon: FaWhatsapp },
-  { label: 'Email', handle: 'info@moonsportsgroup.com', note: 'Propuestas y documentación', href: 'mailto:info@moonsportsgroup.com', icon: FiMail },
+  { label: 'WhatsApp', handle: '+54 9 11 3818-3524', note: 'La vía más rápida', href: 'https://wa.me/5491100000000', icon: FaWhatsapp },
   { label: 'Instagram', handle: '@moonsportsgroup_', note: 'Novedades y agenda', href: 'https://www.instagram.com/moonsportsgroup_/', icon: FaInstagram },
-  { label: 'Marketing', handle: 'LED Sports · @_ledsports', note: 'Marketing y contenido', href: 'https://www.instagram.com/_ledsports/', icon: FaInstagram },
+  { label: 'LinkedIn', handle: '/in/moon-sports-group', note: 'Propuestas y documentación', href: 'https://www.linkedin.com/company/moon-sports-group/', icon: FaLinkedinIn },
+  { label: 'Marketing', handle: 'LED Sports · @_ledsports', note: 'Marketing y contenido', href: 'https://www.instagram.com/_ledsports/', icon: RiMegaphoneLine },
 ]
 
 const EASE = 'cubic-bezier(.23,1,.32,1)'
